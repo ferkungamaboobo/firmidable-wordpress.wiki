@@ -17,7 +17,7 @@ This code is connected to `wp_enqueue_scripts` and deregisters the default `jque
 	<script type='text/javascript' src='https://dev.firmidable.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=1.4.1'></script>
 
 ### Adds:
-`<script type='text/javascript' integrity="sha256-hVVnYaiADRTO2PzUGmuLJr8BLUSjGIZsDYGmIJLv2b8=" crossorigin="anonymous" src='https://code.jquery.com/jquery-3.1.1.min.js'></script>`
+	<script type='text/javascript' integrity="sha256-hVVnYaiADRTO2PzUGmuLJr8BLUSjGIZsDYGmIJLv2b8=" crossorigin="anonymous" src='https://code.jquery.com/jquery-3.1.1.min.js'></script>
 
 ***
 
