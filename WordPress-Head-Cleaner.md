@@ -36,33 +36,32 @@ This code only removes functionality.
 
 ***XML-RPC Code***
 
-`<link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://dev.firmidable.com/xmlrpc.php?rsd" />`
+	<link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://dev.firmidable.com/xmlrpc.php?rsd" />
 
 ***Windows Live Writer Manifest***
 
-`<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="https://dev.firmidable.com/wp-includes/wlwmanifest.xml" />`
+	<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="https://dev.firmidable.com/wp-includes/wlwmanifest.xml" />
 
 ***Meta Generator***
 
-`<meta name="generator" content="WordPress 4.9.5" />`
+	<meta name="generator" content="WordPress 4.9.5" />
 
 ***Link Rel=Shortlink***
 
-`<link rel='shortlink' href='https://dev.firmidable.com/' />`
+	<link rel='shortlink' href='https://dev.firmidable.com/' />
 
 ***JSON Cache***
 
-`<link rel='https://api.w.org/' href='https://dev.firmidable.com/wp-json/' />`
+	<link rel='https://api.w.org/' href='https://dev.firmidable.com/wp-json/' />
 
 ***OEmbed Links***
 
-`<link rel="alternate" type="application/json+oembed" href="https://dev.firmidable.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdev.firmidable.com%2F" />`
-
-`<link rel="alternate" type="text/xml+oembed" href="https://dev.firmidable.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdev.firmidable.com%2F&#038;format=xml" />`
+	<link rel="alternate" type="application/json+oembed" href="https://dev.firmidable.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdev.firmidable.com%2F" />
+	<link rel="alternate" type="text/xml+oembed" href="https://dev.firmidable.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdev.firmidable.com%2F&#038;format=xml" />
 
 ***Footer WP-Embed JS***
 
-`<script type='text/javascript' src='https://dev.firmidable.com/wp-includes/js/wp-embed.min.js?ver=4.9.5'></script>`
+	<script type='text/javascript' src='https://dev.firmidable.com/wp-includes/js/wp-embed.min.js?ver=4.9.5'></script>
 
 ## Link to file on GitHub
 https://github.com/ferkungamaboobo/firmidable-wordpress/blob/master/tmc/head-cleaner/head-cleaner.php
