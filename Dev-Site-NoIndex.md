@@ -4,10 +4,8 @@
 1. Type the dev site subdomain into the field that says **Dev Site Subdomain**
 
 ## Caveats
-* This does not affect the sitewide setting under "Settings" > "Reading" -- **Search Engine Visibility**
-** Make sure this setting is not checked when using.
-* **IMPORTANT:** If nothing is input into **Dev Site Subdomain** the entire site will be NoIndexed!
-**  Make sure the subdomain is entered!
+* This does not affect the sitewide setting under "Settings" > "Reading" -- **Search Engine Visibility**. Make sure this setting is not checked when using.
+* **IMPORTANT:** If nothing is input into **Dev Site Subdomain** the entire site will be NoIndexed! Make sure the subdomain is entered!
 
 ***
 
