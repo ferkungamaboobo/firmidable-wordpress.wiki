@@ -7,9 +7,9 @@ Welcome to the firmidable-wordpress wiki!
 * [Rewrite title tags and meta descriptions](https://github.com/ferkungamaboobo/firmidable-wordpress/wiki/SEO-Meta-Tags)
 * [Install Facebook Open Graph meta tags](https://github.com/ferkungamaboobo/firmidable-wordpress/wiki/Open-Graph-Settings)
 * [Install Twitter Card meta tags](https://github.com/ferkungamaboobo/firmidable-wordpress/wiki/Twitter-Card-Settings)
-* Install a robust and lightweight form client with source tracking
-* Run the form client via SMTP
-* Save form submissions in the database
+* [Install a robust and lightweight form client with source tracking](https://github.com/ferkungamaboobo/firmidable-wordpress/wiki/Firmidable-Mailer)
+* [Run the form client via SMTP](https://github.com/ferkungamaboobo/firmidable-wordpress/wiki/Mailer-SMTP-Settings)
+* [Save form submissions in the database](https://github.com/ferkungamaboobo/firmidable-wordpress/wiki/Mailer-Database-Settings)
 * [Install the CallRail Dynamic Number Insertion code](https://github.com/ferkungamaboobo/firmidable-wordpress/wiki/CallRail)
 * [Install the nGage Live Chat code](https://github.com/ferkungamaboobo/firmidable-wordpress/wiki/nGage)
 * [Install Google Analytics](https://github.com/ferkungamaboobo/firmidable-wordpress/wiki/Google-Analytics)
