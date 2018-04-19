@@ -44,7 +44,13 @@ It also adds to the [Google Analytics code](https://github.com/ferkungamaboobo/f
 
 ## Link to file on GitHub
 
-https://github.com/ferkungamaboobo/firmidable-wordpress/blob/master/tmc/linkedin/linkedin.php#L2
+Analytics code - https://github.com/ferkungamaboobo/firmidable-wordpress/blob/master/tmc/mailer/mailer.php#L4
+
+Mailer code - https://github.com/ferkungamaboobo/firmidable-wordpress/blob/master/tmc/mailer/mailer.php#L8
+
+Form Action code - https://github.com/ferkungamaboobo/firmidable-wordpress/blob/master/tmc/mailer/form.php
+
+Form insertion javascript - https://github.com/ferkungamaboobo/firmidable-wordpress/blob/master/tmc/mailer/js/mailer.js
 
 ***
 
