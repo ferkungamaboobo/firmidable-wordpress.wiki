@@ -11,11 +11,11 @@
 * You will need to add some code to act on the change in the cookie - 
 
 ## Sample Code for Cookies
-<?php if($_COOKIE["Variant"]==1) { ?>
-<script>
-	// Your code here
-</script>
-<?php } ?>
+	<?php if($_COOKIE["Variant"]==1) { ?>
+	<script>
+		// Your code here
+	</script>
+	<?php } ?>
 
 ***
 
