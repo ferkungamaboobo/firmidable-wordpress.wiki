@@ -12,7 +12,7 @@
 
 ## Code Output
 
-The code connects with `wp_enqueue_scripts` in the footer.
+The code connects with `wp_enqueue_scripts` in the footer and `wp_footer`.
 
 ### Adds:
 	<!-- Start Of NGage -->
