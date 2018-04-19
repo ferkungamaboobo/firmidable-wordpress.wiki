@@ -10,9 +10,9 @@ Welcome to the firmidable-wordpress wiki!
 * Install a robust and lightweight form client with source tracking
 * Run the form client via SMTP
 * Save form submissions in the database
-* Install the CallRail Dynamic Number Insertion code
-* Install the nGage Live Chat code
+* [Install the CallRail Dynamic Number Insertion code](https://github.com/ferkungamaboobo/firmidable-wordpress/wiki/CallRail)
+* [Install the nGage Live Chat code](https://github.com/ferkungamaboobo/firmidable-wordpress/wiki/nGage)
 * [Install Google Analytics](https://github.com/ferkungamaboobo/firmidable-wordpress/wiki/Google-Analytics)
 * [Install the Facebook Pixel](https://github.com/ferkungamaboobo/firmidable-wordpress/wiki/Facebook-Pixel)
 * Set up an A/B test using Google Analytics and site cookies (you still need to add code to the theme to do something with the cookies)
-* Add the LinkedIn embed codes
+* [Add the LinkedIn embed codes](https://github.com/ferkungamaboobo/firmidable-wordpress/wiki/LinkedIn-JS)
