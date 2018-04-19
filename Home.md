@@ -14,5 +14,5 @@ Welcome to the firmidable-wordpress wiki!
 * [Install the nGage Live Chat code](https://github.com/ferkungamaboobo/firmidable-wordpress/wiki/nGage)
 * [Install Google Analytics](https://github.com/ferkungamaboobo/firmidable-wordpress/wiki/Google-Analytics)
 * [Install the Facebook Pixel](https://github.com/ferkungamaboobo/firmidable-wordpress/wiki/Facebook-Pixel)
-* Set up an A/B test using Google Analytics and site cookies (you still need to add code to the theme to do something with the cookies)
+* [Set up an A/B test using Google Analytics and site cookies](https://github.com/ferkungamaboobo/firmidable-wordpress/wiki/Firmidable-A-B-Tester)
 * [Add the LinkedIn embed codes](https://github.com/ferkungamaboobo/firmidable-wordpress/wiki/LinkedIn-JS)
